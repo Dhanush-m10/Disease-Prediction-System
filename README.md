@@ -23,6 +23,10 @@ The model is trained using a symptom-based dataset and deployed using a Streamli
 - Streamlit  
 - Google Colab  
 
+🔗 Live Demo
 
-## 📂 Project Structure
+👉 Live Application:  
+https://aboveground-samson-tongue.ngrok-free.dev
+
+
 

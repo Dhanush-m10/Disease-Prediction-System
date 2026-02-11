@@ -25,7 +25,7 @@ The model is trained using a symptom-based dataset and deployed using a Streamli
 
 🔗 Live Demo
 
-👉 Live Application:  
+👉 Live working Application of prediction model:  
 https://aboveground-samson-tongue.ngrok-free.dev
 
 
